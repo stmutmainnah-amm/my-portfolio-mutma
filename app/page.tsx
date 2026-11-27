@@ -179,8 +179,8 @@ export default function MutmaPortfolioPage() {
         "Alur checkout & manajemen pesanan yang ringkas",
       ],
       tech: "Web / Mobile Dev • MySQL",
-      image: "/projects/quickmeal.jpg",
-      gallery: ["/projects/quickmeal.jpg"],
+      image: "/projects/QuickMeal.jpg",
+      gallery: ["/projects/QuickMeal.jpg"],
       link: "#",
     },
   ];
@@ -258,8 +258,8 @@ export default function MutmaPortfolioPage() {
     message: "",
   });
 
-  const myEmail = "sitimutmainnah@student.ciputra.ac.id"; // Ganti dengan Gmail Anda
-  const myWhatsApp = "628875490110"; // Ganti dengan nomor WA Anda (format 628...)
+  const myEmail = "smutmainnah020627@gmail.com";
+  const myWhatsApp = "628875490110";
 
   const handleCopyEmail = () => {
     navigator.clipboard.writeText(myEmail);
@@ -269,7 +269,7 @@ export default function MutmaPortfolioPage() {
 
   const handleSendWhatsApp = (e: React.FormEvent) => {
     e.preventDefault();
-    const text = `Halo Siti Mutmainnah, saya *${contactForm.name || "Pengunjung Portofolio"}*.%0A%0ATertarik berdiskusi mengenai: *${contactForm.topic}*%0A%0APesan:%0A${contactForm.message}`;
+    const text = `Haloo kak, ada yang bisa di bantuu?%0A%0ASaya *${contactForm.name || "Pengunjung Portofolio"}*.%0A%0ATertarik berdiskusi mengenai: *${contactForm.topic}*%0A%0APesan:%0A${contactForm.message}`;
     window.open(`https://wa.me/${myWhatsApp}?text=${text}`, "_blank");
   };
 
@@ -1240,7 +1240,7 @@ export default function MutmaPortfolioPage() {
                     {[
                       {
                         name: "WhatsApp",
-                        handle: "+62 812-3456-7890",
+                        handle: "+62 8875490110",
                         href: `https://wa.me/${myWhatsApp}`,
                         icon: MessageCircle,
                         color: "text-emerald-400 border-emerald-500/30 bg-emerald-500/10",
@@ -1255,21 +1255,21 @@ export default function MutmaPortfolioPage() {
                       {
                         name: "LinkedIn",
                         handle: "Siti Mutmainnah",
-                        href: "https://linkedin.com/in/username-linkedin-anda",
+                        href: "https://www.linkedin.com/in/stwww-stmutmainnah/",
                         icon: Linkedin,
                         color: "text-sky-400 border-sky-500/30 bg-sky-500/10",
                       },
                       {
                         name: "GitHub",
                         handle: "Code & Repositories",
-                        href: "https://github.com/username-github-anda",
+                        href: "https://github.com/stmutmainnah-amm",
                         icon: Github,
                         color: "text-neutral-200 border-white/20 bg-white/10",
                       },
                       {
                         name: "Instagram",
-                        handle: "@username.instagram",
-                        href: "https://instagram.com/username-ig-anda",
+                        handle: "@siti_mutmainnahhh",
+                        href: "https://www.instagram.com/siti_mutmainnahhh?gwpx=MTNxN29lbWU5ZzJnZQ==",
                         icon: Instagram,
                         color: "text-fuchsia-400 border-fuchsia-500/30 bg-fuchsia-500/10",
                       },
