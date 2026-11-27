@@ -28,7 +28,7 @@ export default function Navbar({ activeTab, setActiveTab }: NavbarProps) {
               key={menu}
               onClick={() => setActiveTab(menu)}
               className={`relative rounded-full px-3.5 py-1.5 text-xs font-medium transition-colors sm:text-sm ${
-                isActive ? "text-neutral-950 font-bold" : "text-neutral-400 hover:text-white"
+                isActive ? "text-neutral-950" : "text-neutral-400 hover:text-white"
               }`}
             >
               {isActive && (

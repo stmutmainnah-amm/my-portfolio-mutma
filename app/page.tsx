@@ -11,7 +11,6 @@ import {
   ExternalLink,
   Mail,
   Globe,
-  Terminal,
   Sparkles,
   FolderGit2,
   GraduationCap,
@@ -108,8 +107,7 @@ export default function MutmaPortfolioPage() {
       image: "/projects/dashboard.jpg",
       gallery: [
         "/projects/dashboard.jpg",
-        "/projects/analisis-slide-1.png",
-        "/projects/analisis-slide-2.png",
+        
       ],
       link: "#",
     },
@@ -244,7 +242,7 @@ export default function MutmaPortfolioPage() {
       year: "2025", // Sesuaikan dengan tahun terbit di sertifikat
       credentialId: "Verified Certificate",
       desc: "Mempelajari konsep fundamental Artificial Intelligence, Machine Learning, Deep Learning, serta penerapannya dalam pemecahan masalah nyata.",
-      image: "/certificates/belajar-dasar-ai.png",
+      image: "/certificates/sertifikat.png",
     },
   ];
   const [activeTab, setActiveTab] = useState("Home");
@@ -318,7 +316,7 @@ export default function MutmaPortfolioPage() {
                 transition={{ duration: 0.5, delay: 0.1 }}
                 className="w-full max-w-4xl text-left px-2"
               >
-                <span className="font-mono text-sm sm:text-xl text-neutral-400">
+                <span className="text-sm sm:text-xl text-neutral-400">
                   2024 — PRESENT
                 </span>
               </motion.div>
@@ -369,7 +367,7 @@ export default function MutmaPortfolioPage() {
                     initial={{ y: 35, opacity: 0 }}
                     animate={{ y: 0, opacity: 1 }}
                     transition={{ duration: 0.6, delay: 1.35, ease: "easeOut" }}
-                    className="mt-1 pr-1 font-mono text-sm sm:text-xl font-bold text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]"
+                    className="mt-1 pr-1 text-sm sm:text-xl text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]"
                   >
                     Siti Mutmainnah
                   </motion.p>
@@ -383,7 +381,7 @@ export default function MutmaPortfolioPage() {
                 transition={{ duration: 0.6, delay: 1.2 }}
                 className="w-full max-w-4xl flex flex-col sm:flex-row justify-between items-center gap-1 mt-2 px-2"
               >
-                <span className="font-mono text-sm sm:text-lg font-medium text-neutral-300">
+                <span className="text-sm sm:text-lg text-neutral-300">
                   Universitas Ciputra Makassar • Semester 5
                 </span>
               </motion.div>
@@ -432,11 +430,6 @@ export default function MutmaPortfolioPage() {
 
                 {/* KOLOM KANAN */}
                 <div className="md:col-span-7 space-y-5 pb-8 sm:pb-10">
-                  <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-mono text-cyan-300">
-                    <Terminal className="h-3.5 w-3.5" />
-                    <span>mutma@uc-makassar:~$ whoami</span>
-                  </div>
-
                   <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
                     Hi, I&apos;m <span className="text-cyan-400">Siti Mutmainnah</span>
                   </h2>
